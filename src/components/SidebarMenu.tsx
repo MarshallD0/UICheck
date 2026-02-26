@@ -14,7 +14,6 @@ function SidebarMenu({ items, activeId, onSelect }: SidebarMenuProps) {
     <nav aria-label="Sidebar menu" className="space-y-2">
       {items.map((item) => {
         const isActive = item.id === activeId
-
         return (
           <button
             key={item.id}

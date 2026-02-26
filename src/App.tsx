@@ -10,8 +10,6 @@ function App() {
 
   const menuItems = [
     { id: 'dashboard', label: 'Dashboard' },
-    { id: 'reportes', label: 'Reportes' },
-    { id: 'ajustes', label: 'Ajustes' },
   ]
 
   const cards = [
