@@ -1,4 +1,3 @@
-import { useState } from 'react'
 import PrimaryButton from './components/PrimaryButton'
 import SidebarMenu from './components/SidebarMenu'
 import InfoCard from './components/InfoCard'
@@ -6,8 +5,6 @@ import ComponenteFooter from './components/Footer'
 import Component from './components/Header'
 
 function App() {
-  const [activeMenu, setActiveMenu] = useState('dashboard')
-
   const menuItems = [
     { id: 'dashboard', label: 'Dashboard' },
   ]
@@ -46,7 +43,7 @@ function App() {
       <div className="mx-auto grid max-w-7xl gap-6 md:grid-cols-[220px_1fr]">
         <aside className="rounded-xl bg-white p-4 shadow-sm">
           <h2 className="mb-4 text-lg font-semibold text-gray-900">Menú</h2>
-          <SidebarMenu items={menuItems} activeId={activeMenu} onSelect={setActiveMenu} />
+          <SidebarMenu items={menuItems} />
         </aside>
 
         <main className="space-y-6">
